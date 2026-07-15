@@ -1,0 +1,5 @@
+# private launch material — never published with the repo
+_launch/
+
+.DS_Store
+node_modules/

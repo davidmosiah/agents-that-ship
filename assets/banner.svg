@@ -1,0 +1,62 @@
+<svg width="1280" height="320" viewBox="0 0 1280 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Agents That Ship — an end-to-end operating playbook for AI coding agents">
+  <defs>
+    <linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="100" y1="0" x2="1180" y2="0">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="0.5" stop-color="#0EA5A3"/>
+      <stop offset="1" stop-color="#FBBF24"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0" r="1">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#0EA5A3" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#0F172A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="320" fill="#0F172A"/>
+  <rect width="1280" height="320" fill="url(#glow)"/>
+
+  <!-- title -->
+  <text x="640" y="128" text-anchor="middle"
+        font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="62" font-weight="800" letter-spacing="1">
+    <tspan fill="#F8FAFC">AGENTS THAT </tspan><tspan fill="#FBBF24">SHIP</tspan>
+  </text>
+  <rect x="490" y="146" width="300" height="4" rx="2" fill="url(#flow)"/>
+
+  <!-- tagline -->
+  <text x="640" y="186" text-anchor="middle"
+        font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="21" font-weight="400" fill="#94A3B8">
+    An end-to-end operating playbook for AI coding agents — from kickoff to store to sunset.
+  </text>
+
+  <!-- pipeline -->
+  <line x1="100" y1="248" x2="1180" y2="248" stroke="url(#flow)" stroke-width="2" opacity="0.85"/>
+
+  <!-- unstick retry loop back to build -->
+  <path d="M 515 248 C 515 218, 390 218, 390 248" stroke="#7C3AED" stroke-width="1.5" fill="none" stroke-dasharray="4 4" opacity="0.75"/>
+
+  <!-- nodes -->
+  <circle cx="140"  cy="248" r="6" fill="#7C3AED"/>
+  <circle cx="265"  cy="248" r="6" fill="#7B4BD8"/>
+  <circle cx="390"  cy="248" r="6" fill="#5F6BC4"/>
+  <circle cx="515"  cy="248" r="6" fill="#3E88B4"/>
+  <circle cx="640"  cy="248" r="6" fill="#0EA5A3"/>
+  <circle cx="765"  cy="248" r="6" fill="#4BAE7E"/>
+  <circle cx="890"  cy="248" r="6" fill="#8DB65B"/>
+  <circle cx="1015" cy="248" r="6" fill="#CBB93C"/>
+  <circle cx="1140" cy="248" r="6" fill="#FBBF24"/>
+
+  <!-- labels (alternating above / below) -->
+  <g font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, monospace" font-size="13" fill="#CBD5E1" text-anchor="middle">
+    <text x="140"  y="230">KICKOFF</text>
+    <text x="265"  y="276">SPEC</text>
+    <text x="390"  y="230">BUILD</text>
+    <text x="515"  y="276">UNSTICK</text>
+    <text x="640"  y="230">POLISH</text>
+    <text x="765"  y="276">FRESH&#160;EYES</text>
+    <text x="890"  y="230">SHIP</text>
+    <text x="1015" y="276">METRICS</text>
+    <text x="1140" y="230">SUNSET</text>
+  </g>
+</svg>
